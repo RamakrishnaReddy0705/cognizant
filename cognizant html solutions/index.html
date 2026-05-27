@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width,intial-scale=1.0">
+       <title>HTML5 BASE TEMPLATE</title>
+       <style>
+        /* Styling using ID */
+         body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+        #confirmation {
+            margin-top: 15px;
+            color: green;
+            font-weight: bold;
+            text-align: center;
+        }
+        #welcome-banner {
+            background-color: blue;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Styling using Class */
+        .event-image {
+            width: 200px;
+            height: 150px;
+            border: 3px solid black;
+            padding: 5px;
+            border-radius: 10px;
+        }
+
+        table {
+            margin: auto;
+            border-spacing: 20px;
+        }
+
+        caption {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        td {
+            text-align: center;
+        }
+        .highlight {
+            background-color: yellow;
+            font-weight: bold;
+            padding: 5px;
+        }
+         body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            width: 700px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        h2 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        select,
+        textarea,
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 10px;
+            border: 3px solid black;
+        }
+
+        #videoMessage,
+        #location {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+    </head>
+    <body>
+        <!--section tag-->
+        <nav>
+          
+               <a  href="#home">home</a>
+          
+               <a  href="#events">Events</a>
+           
+               <a  href="#contact">Contacts</a>
+               <a href="help.html" target="_blank">help</a>
+            
+            
+        </nav>
+         <!-- Welcome Banner -->
+    <div id="welcome-banner">
+        <h1>Welcome Back, User!</h1>
+        <p class="highlight">
+            You have successfully logged in.
+        </p>
+    </div>
+
+    <br>
+
+    <!-- Special Offer with Inline Style -->
+    <p style="color: red; font-weight: bold;">
+        Special Offer: Get 50% discount on premium membership!
+    </p>
+
+    <!-- Highlight Class Example -->
+    <p>
+        Today's <span class="highlight">featured event</span> is now live.
+    </p>
+    <table>
+        <caption>Community Events Gallery</caption>
+
+        <!-- Row 1 -->
+        <tr>
+            <td>
+                <img 
+                    src="https://via.placeholder.com/200x150"
+                    alt="Music Festival"
+                    title="Annual Music Festival"
+                    class="event-image"
+                >
+                <p><b>Music Festival 2026</b></p>
+            </td>
+
+            <td>
+                <img 
+                    src="https://via.placeholder.com/200x150"
+                    alt="Food Carnival"
+                    title="Community Food Carnival"
+                    class="event-image"
+                >
+                <p><b>Food Carnival Event</b></p>
+            </td>
+
+            <td>
+                <img 
+                    src="https://via.placeholder.com/200x150"
+                    alt="Sports Meet"
+                    title="Annual Sports Meet"
+                    class="event-image"
+                >
+                <p><b>Sports Meet 2026</b></p>
+            </td>
+        </tr>
+
+        <!-- Row 2 -->
+        <tr>
+            <td>
+                <img 
+                    src="https://via.placeholder.com/200x150"
+                    alt="Art Exhibition"
+                    title="Local Art Exhibition"
+                    class="event-image"
+                >
+                <p><b>Art Exhibition</b></p>
+            </td>
+
+            <td>
+                <img 
+                    src="https://via.placeholder.com/200x150"
+                    alt="Tree Plantation"
+                    title="Environment Awareness Program"
+                    class="event-image"
+                >
+                <p><b>Tree Plantation Drive</b></p>
+            </td>
+
+            <td>
+                <img 
+                    src="https://via.placeholder.com/200x150"
+                    alt="Tech Workshop"
+                    title="Technology Workshop"
+                    class="event-image"
+                >
+                <p><b>Tech Workshop</b></p>
+            </td>
+        </tr>
+
+    </table>
+
+      <div class="form-container">
+
+        <h2>Event Registration</h2>
+
+        <form onsubmit="showMessage(); return false;">
+
+            <!-- Name -->
+            <label for="name">Full Name</label>
+            <input 
+                type="text"
+                id="name"
+                placeholder="Enter your full name"
+                required
+                autofocus
+            >
+
+            <!-- Email -->
+            <label for="email">Email</label>
+            <input 
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <!-- Date -->
+            <label for="date">Event Date</label>
+            <input 
+                type="date"
+                id="date"
+                required
+            >
+
+            <!-- Event Type -->
+            <label for="event">Event Type</label>
+            <select id="event" required>
+                <option value="">-- Select Event --</option>
+                <option>Music Festival</option>
+                <option>Sports Meet</option>
+                <option>Tech Workshop</option>
+                <option>Food Carnival</option>
+            </select>
+
+            <!-- Message -->
+            <label for="message">Message</label>
+            <textarea 
+                id="message"
+                rows="4"
+                placeholder="Enter your message here..."
+                required
+            ></textarea>
+
+            <!-- Submit Button -->
+            <button type="submit">Register</button>
+
+            <!-- Output Confirmation -->
+            <output id="confirmation"></output>
+
+        </form>
+
+    </div>
+
+        <section id="events">
+               <h1>Events</h1>
+        <p>Details about upcoming events.</p>
+        </section>
+        <section id="home">
+              <h1>Home</h1>
+        <p>Welcome to the homepage.</p>
+        </section>
+        <section id="contact">
+            <h1>Contact</h1>
+        <p>Contact us at support@example.com</p>
+        </section>
+        <div id="welcomeBanner"></div>
+      
+        <div class="container">
+
+        <h2>Community Event Feedback</h2>
+
+        <!-- Phone Number -->
+        <label>Phone Number</label>
+        <input 
+            type="text"
+            id="phone"
+            placeholder="Enter phone number"
+            onblur="validatePhone()"
+        >
+
+        <!-- Event Selection -->
+        <label>Select Event</label>
+        <select id="event" onchange="showFee()">
+            <option value="">--Select--</option>
+            <option>Music Festival</option>
+            <option>Sports Meet</option>
+            <option>Tech Workshop</option>
+        </select>
+
+        <p id="fee"></p>
+
+        <!-- Feedback -->
+        <label>Feedback</label>
+        <textarea 
+            id="feedback"
+            rows="5"
+            placeholder="Enter feedback..."
+            onkeyup="countCharacters()"
+        ></textarea>
+
+        <p id="charCount">Characters: 0</p>
+
+        <!-- Submit Button -->
+        <button onclick="confirmSubmission()">
+            Submit
+        </button>
+
+        <p id="message"></p>
+
+        <br><br>
+
+        <!-- Image -->
+        <center>
+            <img 
+                src="https://via.placeholder.com/200x150"
+                alt="Event Image"
+                title="Double click to enlarge"
+                ondblclick="enlargeImage(this)"
+            >
+        </center>
+
+    </div>
+        <div class="container">
+
+        <h2>Community Event Portal</h2>
+
+        <!-- Video Section -->
+        <h3>Event Promo Video</h3>
+
+        <video controls oncanplay="videoReady()">
+
+            <source 
+                src="https://www.w3schools.com/html/mov_bbb.mp4"
+                type="video/mp4"
+            >
+
+            Your browser does not support video.
+
+        </video>
+
+        <p id="videoMessage"></p>
+
+        <hr>
+
+        <!-- Event Preference -->
+        <h3>Select Preferred Event</h3>
+
+        <label>Event Type</label>
+
+        <select 
+            id="eventType"
+            onchange="savePreference(); markChanged();"
+        >
+            <option value="">--Select Event--</option>
+            <option>Music Festival</option>
+            <option>Sports Meet</option>
+            <option>Tech Workshop</option>
+            <option>Food Carnival</option>
+        </select>
+
+        <!-- Feedback -->
+        <textarea 
+            placeholder="Enter feedback..."
+            onkeydown="markChanged()"
+        ></textarea>
+
+        <!-- Clear Button -->
+        <button onclick="clearPreferences()">
+            Clear Preferences
+        </button>
+
+        <hr>
+
+        <!-- Geolocation -->
+        <h3>Nearby Event Locator</h3>
+
+        <button onclick="findLocation()">
+            Find Nearby Events
+        </button>
+
+        <p id="location"></p>
+
+    </div>
+        
+         
+    </body>
+    <script>
+        function showMessage() {
+            document.getElementById("confirmation").innerHTML =
+                "Registration submitted successfully!";
+        }
+         function validatePhone() {
+            let phone = document.getElementById("phone").value;
+
+            if (phone.length !== 10 || isNaN(phone)) {
+                alert("Enter a valid 10-digit phone number");
+            }
+        }
+
+        /* onchange event */
+        function showFee() {
+            let eventType = document.getElementById("event").value;
+            let feeText = "";
+
+            if (eventType === "Music Festival") {
+                feeText = "Fee: ₹500";
+            }
+            else if (eventType === "Sports Meet") {
+                feeText = "Fee: ₹300";
+            }
+            else if (eventType === "Tech Workshop") {
+                feeText = "Fee: ₹700";
+            }
+
+            document.getElementById("fee").innerHTML = feeText;
+        }
+
+        /* onclick event */
+        function confirmSubmission() {
+            document.getElementById("message").innerHTML =
+                "Form submitted successfully!";
+        }
+
+        /* ondblclick event */
+        function enlargeImage(img) {
+
+            if (img.style.width === "400px") {
+                img.style.width = "200px";
+            } else {
+                img.style.width = "400px";
+            }
+        }
+
+        /* key events */
+        function countCharacters() {
+            let text = document.getElementById("feedback").value;
+            document.getElementById("charCount").innerHTML =
+                "Characters: " + text.length;
+        }
+         let formChanged = false;
+
+        /* ---------------- VIDEO EVENT ---------------- */
+
+        function videoReady() {
+            document.getElementById("videoMessage").innerHTML =
+                "Video ready to play";
+        }
+
+        /* ---------------- BEFORE UNLOAD ---------------- */
+
+        window.onbeforeunload = function () {
+
+            if (formChanged) {
+                return "Your form is not finished. Are you sure you want to leave?";
+            }
+        };
+
+        function markChanged() {
+            formChanged = true;
+        }
+
+        /* ---------------- LOCAL STORAGE ---------------- */
+
+        function savePreference() {
+
+            let selectedEvent =
+                document.getElementById("eventType").value;
+
+            localStorage.setItem("preferredEvent", selectedEvent);
+
+            sessionStorage.setItem("sessionEvent", selectedEvent);
+
+            console.log("Preference Saved:", selectedEvent);
+        }
+
+        function loadPreference() {
+
+            let savedEvent =
+                localStorage.getItem("preferredEvent");
+
+            if (savedEvent) {
+                document.getElementById("eventType").value =
+                    savedEvent;
+            }
+
+            console.log("Preference Loaded:", savedEvent);
+        }
+
+        function clearPreferences() {
+
+            localStorage.clear();
+            sessionStorage.clear();
+
+            alert("Preferences Cleared");
+
+            console.log("Storage Cleared");
+        }
+
+        /* ---------------- GEOLOCATION ---------------- */
+
+        function findLocation() {
+
+            let options = {
+                enableHighAccuracy: true,
+                timeout: 5000,
+                maximumAge: 0
+            };
+
+            navigator.geolocation.getCurrentPosition(
+                showPosition,
+                showError,
+                options
+            );
+        }
+
+        function showPosition(position) {
+
+            let latitude = position.coords.latitude;
+            let longitude = position.coords.longitude;
+
+            document.getElementById("location").innerHTML =
+                "Latitude: " + latitude +
+                "<br>Longitude: " + longitude;
+
+            console.log("Coordinates:", latitude, longitude);
+        }
+
+        function showError(error) {
+
+            let message = "";
+
+            switch (error.code) {
+
+                case error.PERMISSION_DENIED:
+                    message = "User denied location access.";
+                    break;
+
+                case error.TIMEOUT:
+                    message = "Location request timed out.";
+                    break;
+
+                case error.POSITION_UNAVAILABLE:
+                    message = "Location unavailable.";
+                    break;
+
+                default:
+                    message = "Unknown error occurred.";
+            }
+
+            document.getElementById("location").innerHTML =
+                message;
+
+            console.log("Geolocation Error:", message);
+        }
+
+        /* ---------------- PAGE LOAD ---------------- */
+
+        window.onload = loadPreference;
+
+    </script>
+</html>
